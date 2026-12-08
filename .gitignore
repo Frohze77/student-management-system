@@ -1,0 +1,19 @@
+# Java & Spring Boot
+backend/target/
+demo/target/
+*.jar
+*.war
+data/
+*.mv.db
+*.trace.db
+
+# React & Node.js
+frontend/node_modules/
+student-frontend/node_modules/
+frontend/dist/
+student-frontend/dist/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
